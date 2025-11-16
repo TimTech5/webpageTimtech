@@ -1,0 +1,442 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <script
+      src="https://kit.fontawesome.com/5c72ae1120.js"
+      crossorigin="anonymous"
+    ></script>
+  
+  </head>
+  <body>
+    <div id="header">
+      <div class="container">
+        <nav>
+          <img src="images/logo.png" class="logo" />
+          <ul id="sidemenu">
+            <li><a href="#header"> Home </a></li>
+            <li><a href="#about"> About </a></li>
+            <li><a href="#services"> Services</a></li>
+            <li><a href="#portfolio"> Portfolio </a></li>
+            <li><a href="#contact"> Contact </a></li>
+            <i class="fa-solid fa-xmark" onclick="closemenu()"></i>
+          </ul>
+          <i class="fa-solid fa-bars" onclick="openmenu()"></i>
+        </nav>
+        <div class="header-text">
+          <p>Front-End Developer</p>
+          <h1>Hi, I'm <span> Afeni Samuel </span> <br />Oluwatimilehin</h1>
+          <div class=" head-social"> 
+           <a href="https://github.com/TimTech5" target="_blank"><img src="images/github-mark-white.png" alt="Timtech github page" class="git"></a> 
+            <a href="https://www.linkedin.com/in/oluwatimilehin-samuel-27992a2a7/"
+            target="_blank"><img src="images/linkedin.png" alt="Timtech linkedin page" class="linked"></a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- About Section-->
+
+    <div id="about">
+      <div class="container">
+        <div class="row">
+          <div class="about-col-1">
+            <img src="images/about-pic.jpg" />
+          </div>
+
+          <div class="about-col-2">
+            <h1 class="sub-title">About Me</h1>
+
+            <p>
+              i am a frontend developer and graphic designer skilled in crafting
+              intuitive interfaces, blending creativity with functionality to
+              deliver compelling user experience.
+            </p>
+            <div class="tab-titles">
+              <p class="tab-links active-link" onclick="opentab('skills')">
+                Skills
+              </p>
+              <p class="tab-links" onclick="opentab('experience')">
+                Experience
+              </p>
+              <p class="tab-links" onclick="opentab('education')">Education</p>
+              <p class="tab-links active-link" onclick="opentab('internship')">
+                Internships
+              </p>
+            </div>
+
+            <!-- skills-->
+            <div class="tab-contents active-tab" id="skills">
+              <ul>
+                <li>
+                  <span> UI/UX</span><br />
+                  Designing Web/App interfaces
+                  
+                </li>
+                <li>
+                  <span>Front-End Web Development</span><br />
+                  Developing top-notch web interfaces
+                </li>
+                <li>
+                  <span> Graphic Designing</span><br />
+                  Designing problem-solving designs
+                </li>
+              </ul>
+            </div>
+            <!-- experience-->
+            <div class="tab-contents" id="experience">
+              <ul>
+                <li>
+                  <span> 2024 - Current </span><br />
+                  Front-End Training at Digital World
+                </li>
+                <li>
+                  <span> 2023 - Current </span><br />
+                  Graphics Designer at Digital World
+                </li>
+              </ul>
+            </div>
+
+            <!--education-->
+
+            <div class="tab-contents" id="education">
+              <ul>
+                <li>
+                  <span> 2024</span><br />
+                  Front-end development
+                </li>
+                <li>
+                  <span>2023</span><br />
+                  Certificate of National Service (NYSC)
+                </li>
+                <li>
+                  <span> 2021 </span><br />
+                  B.SC(ED) in Mathematics, Federal University of Oye Ekiti
+                </li>
+              </ul>
+            </div>
+            <!--ends here-->
+
+
+          <!-- internships-->
+          <div class="tab-contents" id="internship">
+            <ul>
+              <li>
+                <span> 2024 - Current </span><br />
+                The Clone Internship
+              </li>
+              
+            </ul>
+          </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <a href="./certificates/index.html" class="btn"> Professional Certificates </a>
+
+
+
+
+    <!--services-->
+
+    <div id="services">
+      <div class="container">
+        <h1 class="sub-title">My Services</h1>
+        <div class="services-list">
+          <div>
+            <i class="fa-solid fa-code"></i>
+            <h2>Web Development</h2>
+            <p>
+              As a frontend developer, I build intuitive, responsive, and
+              visually engaging user interfaces, ensuring seamless user
+              experiences across all devices.I develop responsive, user-friendly
+              interfaces that enhance user engagement, streamline navigation.
+            </p>
+            <i class="fa fa-hand-pointer-o" aria-hidden="true"></i>
+            <a id="more-work" href="project.html">Click to view more of my projects</a>
+          </div>
+
+          <div>
+            <i class="fa-solid fa-crop"></i>
+            <h2>UI/UX Design</h2>
+            <p>
+              I design intuitive and engaging user interfaces and experiences,
+              solving customer problems by enhancing usability, improving
+              interaction, and creating visually appealing designs that meet
+              both user needs and business goals. <br />
+              <i class="fa fa-hand-pointer-o" aria-hidden="true"></i>
+              <a id="more-work" href="#">Click to view more of my projects</a>
+            </p>
+          </div>
+
+          <div>
+            <i class="fa-solid fa-pen-nib"></i>
+            <h2>Graphic Design</h2>
+            <p>
+              Graphic designs blend creativity and technology, transforming
+              ideas into visual narratives that communicate, captivate, and
+              inspire audiences effectively. I create visually appealing designs
+              tailored to solve customer challenges, enhancing brand identity,
+              communication, and engagement effectively.
+            </p>
+            <i class="fa fa-hand-pointer-o" aria-hidden="true"></i>
+            <a id="more-work" href="#">Click to view more of my projects <span><i class="fa fa-hand-pointer-o" aria-hidden="true"></i></span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Portfolio-->
+    <div id="portfolio">
+      <div class="container">
+        <h1 class="sub-title">My Work</h1>
+        <marquee scrollamount="5px" class="infowork"
+          >Feel free to explore my portfolio and see how my responsive design
+          works across different devices. Check out my projects, skills, and
+          contact information to learn more about what I do.</marquee
+        >
+        <div class="work-list">
+          <div class="work">
+            <img src="images/caltoday3.jpeg" />
+            <div class="layer">
+              <h3>Calculator App</h3>
+              <p>
+                Responsive Calculator, created with basic knowledge of HTML, CSS
+                and Javascript.
+                <span class="linkclick">Click on the link below to view</span>
+              </p>
+              <a href="https://timtechcalc2.netlify.app/" target="_blank">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i
+              ></a>
+            </div>
+          </div>
+
+          <div class="work">
+            <img src="images/work-2.png" />
+            <div class="layer">
+              <h3>Profile Card/Email-Template</h3>
+              <p>
+                Device Adaptability: Media queries are implemented to apply
+                different styles based on the device's screen size, ensuring
+                optimal viewing on any device.
+                <span class="linkclick">Click on the link below to view</span>
+              </p>
+              <a href="https://timtech5.github.io/Profile-Card/" target="_blank">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i
+              ></a>
+            </div>
+          </div>
+
+          <div class="work">
+            <img src="images/value.jpg" />
+            <div class="layer">
+              <h3>Real Estate Website</h3>
+              <p>
+                Device Adaptability: Media queries are implemented to apply
+                different styles based on the device's screen size, ensuring
+                optimal viewing on any device.
+                <span class="linkclick">Click on the link below to view</span>
+              </p>
+              <a href="https://digitalwrld.netlify.app/" target="_blank">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+
+        <a href="project.html" class="btn"> See More </a>
+
+
+        
+
+        <!-- article link section-->
+
+        <div id="Article">
+   
+          
+            <h1 class="sub-title">My Published Articles</h1>
+            <div class="Article-list">
+              
+              <div>
+                <i class="fas fa-laptop-code"></i>
+                <h2>Javascript Destructuring</h2>
+                <p>
+                  JavaScript destructuring allows for the extraction of values from arrays or properties from objects into distinct variables, simplifying code and improving readability.
+                </p>
+                <a href="https://timtechdigitalwrld.hashnode.dev/javascript-destructuring" target="_blank"> Click To Read</a>
+              </div>
+
+              <div>
+                <i class="fas fa-laptop-code"></i>
+                <h2> JS Software Development Kit</h2>
+                <p>
+                  A JavaScript SDK (Software Development Kit) provides tools, libraries, and documentation for developers to integrate third-party services or APIs into their applications, simplifying complex tasks and enhancing functionality.
+                </p>
+                <a href="#"> Click To Read</a>
+              </div>
+
+              <div>
+                <i class="fas fa-laptop-code"></i>
+                <h2> How to generate While Loop with Math.random() </h2>
+                <p>
+                  Use JavaScript's `Math.random()` to create a while loop that continues running until a specific condition is met.
+                </p>
+                <a href="#"> Click To Read</a>
+              </div>
+
+              <div>
+                 <i class="fas fa-laptop-code"></i>
+                <h2>Articles written by me</h2>
+                <p>
+            
+                  Coming Soon
+                </p>
+                <a href="#"> Click To Read</a>
+              </div>
+
+
+            </div>
+      </div>
+<a href="#" class="btn"> Click to Read More Articles </a><br>
+
+        <!--ends-->
+    
+
+
+
+        <!-- NpM link section-->
+
+        <div id="Article">
+        
+          
+          <h1 class="sub-title">Node Package Managers</h1>
+          <div class="Article-list">
+            
+            <div>
+              <i class="fa-brands fa-npm"></i>
+              <h2>Power-Rule </h2>
+             <p>Package Manager for calculations on how to solve derivative questions on power rule</p>
+              <a href="https://www.npmjs.com/package/formula-for-power-rule" target="_blank"> Click To View</a>
+            </div>
+
+            <div>
+              <i class="fa-brands fa-npm"></i>
+              <h2>Light-Switch-Bulb</h2>
+              <p>
+                Package Manager for on and off feature
+              </p>
+              <a href="https://www.npmjs.com/package/light-bulb-switch"> Click To View</a>
+            </div>
+
+            <div>
+              <i class="fa-brands fa-npm"></i>
+              <h2> Rule of Differentiation </h2>
+              <p>
+                Package Manager for calculations on how to solve differentiation questions i.e Chain-rule, Product-rule and Quotient-rule
+              </p>
+              <a href="#"> Click To View</a>
+            </div>
+          </div>
+          </div>
+    
+<a href="https://www.npmjs.com/settings/timtech5/packages" class="btn"> Click for more NPM Packages </a><br>
+
+
+      </div>
+      </div>
+
+      <!--ends-->
+
+
+
+
+
+    <!--contact-->
+    <div id="contact">
+      <div class="container">
+        <div class="row">
+          <div class="contact-left">
+            <h1 class="sub-title">Contact Me</h1>
+            <p>
+              <i class="fa-solid fa-paper-plane"></i>
+              afenisamueltimilehin555@gmail.com
+            </p>
+            <p>
+              <i class="fa-solid fa-square-phone"></i> 08143167437, 08026272195
+            </p>
+            <div class="social-icons">
+              <a href="https://www.facebook.com/" target="_blank">
+                <i class="fa-brands fa-facebook-f"></i
+              ></a>
+              <a href="https://www.twitter.com/Oluwatimil43598" target="_blank"
+                ><i class="fa-brands fa-twitter"></i
+              ></a>
+              <a href="https://www.instagram.com/tim_tech555" target="_blank"
+                ><i class="fa-brands fa-instagram"></i
+              ></a>
+              <a
+                href="https://www.tiktok.com/@timtech54?_t=8nkdNzYulkc&_r=1"
+                target="_blank"
+                ><i class="fa-brands fa-tiktok"></i></a>
+            </div>
+            <a href="images/My_Resume.pdf" download class="btn btn2"
+              >Download CV</a
+            >
+          
+          </div>
+          <div class="contact-right">
+            <form name="submit-to-google-sheet">
+              <input type="text" name="Name" placeholder="Your Name" required />
+              <input
+                type="email"
+                name="Email"
+                placeholder="Your Email"
+                required
+              />
+              <textarea
+                name="Message"
+                rows="6"
+                placeholder="Your Message"
+              ></textarea>
+              <button type="submit" class="btn btn2">Submit</button>
+            </form>
+            <span id="msg"> </span>
+          </div>
+        </div>
+      </div>
+
+      <div class="copyright">
+        <p>
+          Copyright @ Timtech. Made with
+          <i class="fa-solid fa-heart" heart></i> by TimtechDigitalWrld
+        </p>
+      </div>
+    
+      </div>
+    <script src="script.js"></script>
+
+    <script>
+      const scriptURL =
+        "https://script.google.com/macros/s/AKfycbwhxqdr6jt3NacjnShsxDIbeTVuXqXwvAhOC0aJQOZcQ7ibVF1xlSpnmPW7SVHo2EzUhA/exec";
+      const form = document.forms["submit-to-google-sheet"];
+      const msg = document.getElementById("msg");
+
+      form.addEventListener("submit", (e) => {
+        e.preventDefault();
+        fetch(scriptURL, { method: "POST", body: new FormData(form) })
+          .then((response) => {
+            msg.innerHTML = "Message delivered succesfully";
+            setTimeout(function () {
+              msg.innerHTML = "";
+            }, 5000);
+            form.reset();
+          })
+          .catch((error) => console.error("Error!", error.message));
+      });
+    </script>
+  </body>
+
+</html>
